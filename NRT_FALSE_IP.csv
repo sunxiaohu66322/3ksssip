@@ -1,10 +1,7 @@
 ﻿IP地址,端口,TLS,数据中心,国家,地区,城市,ASN,ORG,延迟(ms),速度(MB/s)
-47.236.125.62,8080,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",635,12.63
-121.140.9.141,32400,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,286,6.81
-47.236.125.62,2086,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",740,5.25
-47.236.125.62,2082,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",636,4.64
-1.227.153.129,29876,FALSE,KIX,JP,Asia Pacific,Osaka,9318,SK Broadband Co Ltd,218,4.53
-220.73.100.39,20070,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,398,2.36
-47.236.125.62,8880,FALSE,KIX,JP,Asia Pacific,Osaka,45102,"Alibaba US Technology Co., Ltd.",792,2.18
-146.56.182.4,8880,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,461,1.58
-140.238.29.117,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,682,0.07
+43.153.181.217,80,FALSE,NRT,JP,Asia Pacific,Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",727,20.82
+140.238.19.2,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,290,10.44
+220.73.100.39,20070,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,210,5.87
+121.140.9.141,32400,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,259,4.80
+146.56.166.32,2086,FALSE,ICN,KR,Asia Pacific,Seoul,31898,ORACLE-BMC-31898,189,3.91
+140.238.29.117,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,351,3.77
