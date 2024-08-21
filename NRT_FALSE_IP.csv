@@ -1,7 +1,5 @@
 ﻿IP地址,端口,TLS,数据中心,国家,地区,城市,ASN,ORG,延迟(ms),速度(MB/s)
-140.238.19.2,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,479,6.76
-121.140.9.141,32400,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,286,6.57
-220.73.100.39,20070,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,314,4.16
-43.153.181.217,80,FALSE,NRT,JP,Asia Pacific,Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",446,2.20
-146.56.182.4,8880,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,487,1.60
-140.238.29.117,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,487,0.10
+43.153.181.217,80,FALSE,NRT,JP,Asia Pacific,Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",786,17.82
+121.140.9.141,32400,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,236,6.38
+220.73.100.39,20070,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,284,3.99
+13.230.34.30,80,FALSE,NRT,JP,Asia Pacific,Tokyo,16509,AMAZON-02,274,0.03
