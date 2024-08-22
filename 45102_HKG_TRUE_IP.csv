@@ -1,53 +1,53 @@
 ﻿IP地址,端口,TLS,数据中心,国家,地区,城市,ASN,ORG,延迟(ms),速度(MB/s)
-47.76.213.245,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",163,32.37
-47.238.131.39,2087,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",165,31.92
-8.217.221.165,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",124,27.88
-47.238.131.39,2053,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",150,26.85
-47.76.233.67,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",130,22.30
-8.210.146.108,2083,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",177,22.27
-47.76.189.102,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",159,22.14
-47.76.233.67,2087,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",143,21.31
-8.217.251.62,2096,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",177,20.77
-47.238.131.39,2096,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",132,19.45
-47.238.131.39,2083,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",173,19.34
-8.217.221.165,2053,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",154,18.82
-47.76.189.102,2096,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",186,17.71
-47.76.189.102,2087,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",140,16.95
-47.76.213.245,2087,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",177,16.70
-8.210.42.171,2096,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",604,16.65
-47.76.159.146,8443,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",701,16.62
-47.76.213.245,2083,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",182,15.55
-47.75.101.0,3443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",171,15.47
-8.217.251.62,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",141,15.25
-8.210.42.171,8443,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",690,14.98
-8.217.251.62,2087,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",146,14.81
-47.76.213.245,2053,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",180,14.44
-47.238.131.39,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",152,13.52
-47.76.233.67,2083,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",148,13.24
-47.238.43.79,2087,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",610,12.98
-8.210.101.157,2096,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",739,12.91
-8.217.251.62,2053,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",152,12.12
-47.76.159.146,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",727,11.24
-8.210.101.157,2087,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",687,11.24
-47.238.43.79,2096,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",547,10.31
-8.210.101.157,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",649,6.70
-8.210.42.171,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",732,6.19
-47.76.189.102,2053,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",149,6.17
-47.242.176.237,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",370,4.86
-47.240.15.210,4432,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",119,4.75
-47.242.176.237,2096,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",467,4.59
-47.76.159.146,2083,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",645,4.49
-47.76.159.146,2096,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",622,4.02
-8.210.101.157,2083,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",716,3.81
-47.242.171.94,2096,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",160,3.81
-47.76.159.146,2087,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",730,3.12
-47.76.213.245,2096,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",165,2.80
-47.238.43.79,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",693,2.12
-8.210.101.157,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",715,1.95
-47.242.60.161,443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",174,1.69
-47.56.196.176,9443,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",185,1.39
-47.242.176.237,2053,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",606,1.35
-47.238.43.79,8443,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",681,0.92
-8.210.142.146,12346,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",141,0.60
-47.242.176.237,2087,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",589,0.54
-8.210.200.31,11991,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",150,0.16
+47.76.233.67,2087,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",235,17.26
+47.243.183.127,2087,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",876,16.12
+47.242.157.96,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",605,13.13
+8.210.101.157,2096,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",725,12.50
+8.210.101.157,2087,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",657,10.98
+47.243.183.127,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",598,10.88
+47.238.131.39,2096,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",238,10.09
+47.76.159.146,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",620,9.93
+8.217.239.116,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",630,9.89
+47.238.131.39,8443,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",228,9.55
+47.243.42.155,2083,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",229,9.47
+47.76.159.146,2083,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",748,7.95
+8.218.11.90,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",564,7.73
+47.243.42.155,2087,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",217,7.60
+47.238.131.39,2053,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",248,7.30
+47.238.131.39,2083,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",248,7.28
+47.242.155.183,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",770,7.04
+8.210.101.157,2083,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",669,6.50
+8.210.101.157,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",597,6.38
+47.242.59.216,8443,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",183,6.34
+47.242.79.71,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",608,6.08
+47.76.159.146,2053,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",557,6.04
+47.242.157.96,2053,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",629,5.75
+47.242.79.71,2053,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",608,5.65
+8.210.207.214,2096,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",665,5.62
+47.242.155.183,2096,TRUE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",750,5.48
+47.242.155.183,2083,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",608,5.46
+8.210.207.214,2083,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",665,5.15
+47.242.157.96,2096,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",772,5.12
+47.242.59.216,2096,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",246,4.85
+47.242.155.183,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",597,4.41
+8.218.11.90,2087,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",599,4.31
+47.243.183.127,2083,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",610,4.01
+47.242.59.216,2083,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",224,3.82
+47.242.157.96,2087,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",594,3.59
+47.243.183.127,2096,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",628,3.59
+47.243.42.155,2053,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",240,3.48
+8.210.101.157,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",703,3.19
+47.242.79.71,2083,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",630,3.14
+8.210.207.214,2087,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",760,3.12
+47.242.155.183,2087,TRUE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",376,3.03
+47.240.15.210,4432,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",610,2.71
+47.243.183.127,2053,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",683,1.91
+47.243.42.155,8443,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",189,1.72
+8.210.207.214,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",582,1.12
+47.242.79.71,2096,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",642,0.97
+47.243.42.155,2096,TRUE,TPE,TW,Asia Pacific,Taipei,45102,"Alibaba US Technology Co., Ltd.",255,0.97
+47.76.159.146,2096,TRUE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",742,0.90
+8.217.251.62,8443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",680,0.52
+8.210.142.146,12346,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",182,0.14
+8.210.92.27,443,TRUE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",639,0.06
+8.210.200.31,11991,TRUE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",551,0.01
