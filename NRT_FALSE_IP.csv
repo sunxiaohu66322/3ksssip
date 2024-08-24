@@ -1,12 +1,22 @@
 ﻿IP地址,端口,TLS,数据中心,国家,地区,城市,ASN,ORG,延迟(ms),速度(MB/s)
-140.238.19.2,443,FALSE,SIN,SG,Asia Pacific,Singapore,31898,ORACLE-BMC-31898,895,2.83
-140.238.29.117,443,FALSE,DFW,US,North America,Dallas,31898,ORACLE-BMC-31898,575,1.90
-220.73.100.39,20070,FALSE,SJC,US,North America,San Jose,4766,Korea Telecom,549,1.37
-47.236.125.62,2095,FALSE,SIN,SG,Asia Pacific,Singapore,45102,"Alibaba US Technology Co., Ltd.",627,0.89
-47.236.125.62,8080,FALSE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",783,0.78
-47.236.125.62,2086,FALSE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",847,0.77
-47.236.125.62,2082,FALSE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",915,0.72
-47.236.125.62,2052,FALSE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",811,0.70
-121.140.9.141,32400,FALSE,DFW,US,North America,Dallas,4766,Korea Telecom,572,0.20
-47.236.125.62,80,FALSE,LAX,US,North America,Los Angeles,45102,"Alibaba US Technology Co., Ltd.",895,0.16
-47.236.125.62,8880,FALSE,SJC,US,North America,San Jose,45102,"Alibaba US Technology Co., Ltd.",814,0.15
+140.238.19.2,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,302,13.79
+8.219.153.237,2095,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",648,13.74
+13.230.34.30,80,FALSE,NRT,JP,Asia Pacific,Tokyo,16509,AMAZON-02,182,11.20
+8.219.153.237,8880,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",582,10.54
+140.238.29.117,443,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,285,8.86
+47.236.125.62,8080,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",583,7.96
+146.56.182.4,8880,FALSE,NRT,JP,Asia Pacific,Tokyo,31898,ORACLE-BMC-31898,322,7.78
+8.219.153.237,2052,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",590,7.29
+47.236.125.62,80,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",575,6.00
+8.219.153.237,8080,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",609,5.47
+121.140.9.141,32400,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,292,5.02
+47.236.125.62,2086,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",605,4.68
+47.236.125.62,2095,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",610,4.32
+47.236.125.62,2052,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",595,3.48
+8.219.153.237,2086,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",617,3.44
+8.219.153.237,80,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",607,3.31
+47.236.125.62,8880,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",614,3.18
+220.73.100.39,20070,FALSE,NRT,JP,Asia Pacific,Tokyo,4766,Korea Telecom,200,2.75
+47.236.125.62,2082,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",612,2.71
+8.219.153.237,2082,FALSE,NRT,JP,Asia Pacific,Tokyo,45102,"Alibaba US Technology Co., Ltd.",627,2.61
+43.153.181.217,80,FALSE,NRT,JP,Asia Pacific,Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",193,0.66
