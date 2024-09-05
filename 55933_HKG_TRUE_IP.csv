@@ -1,3 +1,2 @@
 ﻿IP地址,端口,TLS,数据中心,国家,地区,城市,ASN,ORG,延迟(ms),速度(MB/s)
-206.237.24.40,2083,TRUE,HKG,HK,Asia Pacific,Hong Kong,55933,Cloudie Limited,288,3.45
-206.237.22.91,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,55933,Cloudie Limited,281,1.43
+206.237.22.91,8443,TRUE,HKG,HK,Asia Pacific,Hong Kong,55933,Cloudie Limited,298,1.49
