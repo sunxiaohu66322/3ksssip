@@ -1,5 +1,14 @@
 ﻿IP地址,端口,TLS,数据中心,国家,地区,城市,ASN,ORG,延迟(ms),速度(MB/s)
-43.154.96.33,80,FALSE,HKG,HK,Asia Pacific,Hong Kong,132203,"Tencent Building, Kejizhongyi Avenue",136,39.58
-38.207.172.42,80,FALSE,HKG,HK,Asia Pacific,Hong Kong,967,VMISS,489,1.86
-183.232.159.226,18888,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,497,0.55
-183.232.159.226,887,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,227,0.17
+183.232.159.226,887,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,453,31.57
+43.154.96.33,80,FALSE,HKG,HK,Asia Pacific,Hong Kong,132203,"Tencent Building, Kejizhongyi Avenue",127,27.56
+183.232.159.226,58888,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,197,26.10
+117.160.202.148,2095,FALSE,HKG,HK,Asia Pacific,Hong Kong,24445,"Henan Mobile Communications Co.,Ltd",283,11.31
+37.123.196.135,443,FALSE,HKG,HK,Asia Pacific,Hong Kong,41378,Kirino LLC,406,5.98
+202.181.26.195,80,FALSE,HKG,HK,Asia Pacific,Hong Kong,55933,Cloudie Limited,182,5.61
+183.232.159.226,18888,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,430,2.11
+47.57.13.107,80,FALSE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",119,1.49
+183.232.159.226,887,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,460,1.48
+183.232.159.226,2052,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,456,1.37
+183.232.159.226,58888,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,457,1.12
+183.232.159.226,2052,FALSE,HKG,HK,Asia Pacific,Hong Kong,56040,China Mobile communications corporation,458,0.69
+47.57.13.107,80,FALSE,HKG,HK,Asia Pacific,Hong Kong,45102,"Alibaba US Technology Co., Ltd.",142,0.52
